@@ -22,6 +22,10 @@ Full-Stack Developer em transição para DevOps Engineer, focado na construção
 - **Infraestrutura Cloud**: Provisionamento de clusters EKS com observabilidade e gestão via ArgoCD.
 - **[DEV](https://github.com/juliofilizzola/dev)**: Scripts para automação de setup pós-formatação (Shell/PowerShell).
 
+
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=juliofilizzola&langs_count=5&theme=chartreuse-dark)](https://github-stats-extended.vercel.app/api/top-langs?username=juliofilizzola&langs_count=5&theme=chartreuse-dark)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api?username=juliofilizzola&include_all_commits=true&theme=chartreuse-dark)](https://github-stats-extended.vercel.app/api?username=juliofilizzola&include_all_commits=true&theme=chartreuse-dark)
+
 ## 📫 Contato
 
 📧 [juliofilizzola@hotmail.com](mailto:juliofilizzola@hotmail.com) | 💼 [LinkedIn](https://www.linkedin.com/in/julio-filizzola/)
