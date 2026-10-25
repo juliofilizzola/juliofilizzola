@@ -23,7 +23,7 @@ Full-Stack Developer em transição para DevOps Engineer, focado na construção
 - **[DEV](https://github.com/juliofilizzola/dev)**: Scripts para automação de setup pós-formatação (Shell/PowerShell).
 
 
-[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=juliofilizzola&langs_count=5&theme=chartreuse-dark)](https://github-stats-extended.vercel.app/api/top-langs?username=juliofilizzola&langs_count=5&theme=chartreuse-dark)
+[![GitHub Stats](https://github-stats-extended.vercel.app/api/top-langs?username=juliofilizzola&langs_count=10&theme=chartreuse-dark)](https://github-stats-extended.vercel.app/api/top-langs?username=juliofilizzola&langs_count=10&theme=chartreuse-dark)
 [![GitHub Stats](https://github-stats-extended.vercel.app/api?username=juliofilizzola&include_all_commits=true&theme=chartreuse-dark)](https://github-stats-extended.vercel.app/api?username=juliofilizzola&include_all_commits=true&theme=chartreuse-dark)
 
 ## 📫 Contato
