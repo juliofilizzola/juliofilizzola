@@ -6,7 +6,7 @@ Full-Stack Developer em transição para DevOps Engineer, focado na construção
 
 - **DevOps & Cloud:** AWS (EKS, ECS, S3, Route53, Lambda, SQS), Terraform, Kubernetes, Helm, ArgoCD, Docker, GitHub Actions
 - **Linguagens:** TypeScript, Go, Java, Kotlin, Python, C#, Bash, PowerShell
-- **Backend & Dados:** Node.js, FastAPI, Spring Boot, PostgreSQL, MongoDB, Elasticsearch, Redis, Kafka
+- **Backend & Dados:** Node.js, FastAPI, Spring Boot, PostgreSQL, MongoDB, Redis, Kafka
 - **Frontend:** React, Vue.js
 
 ## 🎯 Foco Atual
